@@ -1,9 +1,9 @@
-#My Portfolio
+#My Portfolio :
 My first personal portfolio project.
 
 ##Technologies Used
 - HTML
 - CSS
 
-##About
+##About :
 This project was created as a part of my web development learning journey.
